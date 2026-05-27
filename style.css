@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Thea's Profile</title>
+	<meta name="description" content="This is the profile of Thea Sfeir">
+	<meta charset="UTF-8">
+
+	<style>
+		body {
+			background: #FFF0F6;
+			color: #5C2A4A;
+			font-family: Lora, serif;
+			font-size: 16px;
+			font-weight: lighter;
+		}
+
+		#introduction {
+			text-align: center;
+		}
+
+		h1, h2, h3 {
+			font-family: Roboto, sans-serif;
+		}
+
+		h1 {
+			color: #C2185B;
+			font-weight: 900;
+			letter-spacing: 10px;
+			font-size: 32px;
+			text-transform: uppercase;
+		}
+
+		h2 {
+			color: #E75480;
+			font-size: 20px;
+			font-weight: 500;
+		}
+
+		a {
+			font-family: Roboto, sans-serif;
+			text-decoration: none;
+			color: #FF69B4;
+			font-weight: 600;
+			font-size: 16px;
+		}
+
+		a:hover {
+			color: #C2185B;
+		}
+
+		.container {
+			width: 700px;
+			margin: 40px auto;
+		}
+
+		@media (max-width: 760px) {
+			.container { width: 600px; }
+		}
+
+		@media (max-width: 500px) {
+			.container { width: 400px; }
+		}
+
+		.card-white {
+			background-color: white;
+			padding: 40px;
+			box-shadow: 0px 10px 30px rgba(255, 105, 180, 0.15);
+			border-radius: 12px;
+			margin: 20px 0px;
+			text-align: center;
+		}
+
+		.img-circle {
+			border-radius: 50%;
+			border: 4px solid #FFB6C1;
+			display: block;
+			margin: 0 auto;
+		}
+
+		.btn-blue {
+			background-color: #FF69B4;
+			color: white;
+			padding: 15px 20px;
+			border-radius: 6px;
+			display: inline-block;
+			text-decoration: none;
+			margin-top: 10px;
+		}
+
+		.btn-blue:hover {
+			background-color: #C2185B;
+			color: white;
+		}
+
+		.list-inline {
+			list-style: none;
+			padding-left: 0px;
+		}
+
+		.list-inline li {
+			display: inline;
+			padding: 10px;
+		}
+
+		.list-inline i {
+			font-size: 50px;
+			color: #FFB6C1;
+		}
+
+		.list-inline i:hover {
+			color: #E75480;
+		}
+
+		#introduction p {
+			margin-bottom: 40px;
+		}
+	</style>
+
+	<script src="https://kit.fontawesome.com/41a3f73d87.js" crossorigin="anonymous"></script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+	<div class="card-white" id="introduction">
+		<h1>Hello, I'm Thea</h1>
+		<img src="images/profile.JPG" class="img-circle" width="100px" alt="Thea Sfeir">
+		<p>
+			I am Lebanese and I am in a Double Degree Program between ESA and ESSEC business schools. I’m passionate about finance and luxury, and my dream later on is to work in finance for a major luxury group such as LVMH, Kering, or Chanel.
+		</p>
+		<a href="https://www.instagram.com/thea_sfeir/" class="btn-blue" target="_blank">Discover My Profile</a>
+	</div>
+
+	<div class="card-white">
+		<h2>Lebanon🇱🇧 and Italy🇮🇹</h2>
+		<p>
+			I lived all my life in Lebanon and I hold Italian nationality.
+		</p>
+	</div>
+
+	<div class="card-white">
+		<h2>Shopping🛍️</h2>
+		<p>
+			I love shopping and discovering new fashion and luxury trends.
+		</p>
+	</div>
+
+	<div class="card-white">
+		<h2>Sport🎾🩰</h2>
+		<p>
+			I have been passionate about ballet and tennis for many years, and I really enjoy practicing both in my free time.
+		</p>
+	</div>
+
+	<div class="card-white">
+		<h2>Follow Me!</h2>
+		<ul class="list-inline">
+			<li>
+				<a href="https://www.instagram.com/thea_sfeir/" target="_blank">
+					<i class="fa-brands fa-instagram"></i>
+				</a>
+			</li>
+			<li>
+				<a href="https://www.linkedin.com/in/theaasfeirr/" target="_blank">
+					<i class="fa-brands fa-linkedin"></i>
+				</a>
+			</li>
+		</ul>
+	</div>
+</div>
+
+</body>
+</html>
