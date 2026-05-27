@@ -1,63 +1,180 @@
+```html
 <!DOCTYPE html>
 <html>
 <head>
-	<title>Thea's Profile</title>
-	<meta name="description" content="This is the profile of Thea Sfeir">
+	<title>Laura's Profile</title>
+	<meta name="description" content="This is the profile of Laura El Ashi">
 	<meta charset="UTF-8">
 	<script src="https://kit.fontawesome.com/41a3f73d87.js" crossorigin="anonymous"></script>
+
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
 	<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-	<link rel="stylesheet" type="text/css" href="style.css">
+
+	<style>
+
+body {
+	background: #F1FFF1;
+	color: #2E4D2E;
+	font-family: Lora, serif;
+	font-size: 16px;
+	font-weight: lighter;
+}
+
+h1, h2, h3{
+	font-family: Roboto, sans-serif;
+}
+
+h1{
+	color: #2E8B57;
+    font-weight: 900;
+    letter-spacing: 10px;
+    font-size: 32px;
+    text-transform: uppercase;
+}
+
+h2 {
+	color: #3CB371;
+	font-size: 20px;
+	font-weight: 500;
+}
+
+a{
+	font-family: Roboto, sans-serif;
+	text-decoration: none;
+	color: #228B22;
+	font-weight: 600;
+	font-size: 16px;
+}
+
+a:hover {
+	color:#006400;
+}
+
+/* Custom design */
+
+.container {
+	width: 700px;
+	margin: 40px auto;
+}
+
+.card-white {
+	background-color: white;
+	padding: 40px;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+	border-radius: 4px;
+	margin: 20px 0px;
+	text-align: center;
+}
+
+.img-circle {
+	border-radius: 50%;
+}
+
+.btn-blue {
+	background-color: #2E8B57;
+	color: white;
+	padding: 15px 20px;
+	border-radius: 4px;
+}
+
+.btn-blue:hover {
+	background-color: #006400;
+	color: white;
+}
+
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+}
+
+.list-inline li {
+	display: inline;
+	padding: 10px;
+}
+
+.list-inline i {
+	font-size: 50px;
+	color: #3CB371;
+}
+
+.list-inline i:hover {
+	color: #006400;
+}
+
+#introduction p {
+	margin-bottom: 40px;
+}
+
+	</style>
+
 </head>
 
 <body>
 
 <div class="container">
+
 	<div class="card-white" id="introduction">
-		<h1>Hello, I'm Thea</h1>
-		<img src="images/profile.JPG" class="img-circle" width="100px" alt="Thea Sfeir">
+		<h1>Hello, I'm Laura</h1>
+
+		<img src="images/profile.JPG" class="img-circle" width="100px" alt="Laura El Ashi">
+
 		<p>
-		I am Lebanese and I am in a Double Degree Program between ESA and ESSEC business schools. I’m passionate about finance and luxury, and my dream later on is to work in finance for a major luxury group such as LVMH, Kering, or Chanel.
+		I am Lebanese and I am in a Double Degree Program between ESA and ESSEC business schools. I love finance and have developed a strong interest in the luxury industry, and my dream is to build a career that combines both worlds professionally.
 		</p>
-		<a href="https://www.instagram.com/thea_sfeir/" class="btn-blue" target="_blank">Discover My Profile</a>
+
+		<a href="https://www.instagram.com/laura.elashi?igsh=a2Jxemxpd2xwcHl2&utm_source=qr" class="btn-blue" target="_blank">
+			Discover My Profile
+		</a>
 	</div>
+
 	<div class="card-white">
-		<h2>Lebanon🇱🇧 and Italy🇮🇹</h2>
+		<h2>Lebanon🇱🇧 and Serbia🇷🇸</h2>
+
 		<p>
-		I lived all my life in Lebanon and i hold the Italian nationality.
+		I lived all my life in Lebanon and i have the Serbian nationality.
 		</p>
 	</div>
+
 	<div class="card-white">
-		<h2>Shopping🛍️</h2>
+		<h2>Watching movies and TV Shows🎥</h2>
+
 		<p>
-		I love shopping and discovering new fashion and luxury trends.
+		I love watching movies and TV shows, especially because they allow me to discover different perspectives, cultures, and storytelling styles while also being a great way to relax and unwind.
 		</p>	
 	</div>
+
 	<div class="card-white">
-		<h2>Sport🎾🩰</h2>
+		<h2>Sports🎾⛷️🏊‍♀️</h2>
+
 		<p>
-		I have been passionate about ballet and tennis for many years, and I really enjoy practicing both in my free time.
+		I’ve always been very active and passionate about sports, especially swimming, skiing, and tennis, which I’ve practiced for many years and continue to enjoy in my free time.
 		</p>
 	</div>
+
 	<div class="card-white">
-		<h2>Follow Me!</h2>
+		<h2>Follow Me!!</h2>
+
 		<ul class="list-inline">
+
 		<li>
-			<a href="https://www.instagram.com/thea_sfeir/" target="_blank">
+			<a href="https://www.instagram.com/laura.elashi?igsh=a2Jxemxpd2xwcHl2&utm_source=qr" target="_blank">
 				<i class="fa-brands fa-instagram"></i>
 			</a>
 		</li>
+
 		<li>
-			<a href="https://www.linkedin.com/in/theaasfeirr/" target="_blank">
+			<a href="https://www.linkedin.com/in/lauraelashi?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank">
 				<i class="fa-brands fa-linkedin"></i>
 			</a>
 		</li>
-		
+
 		</ul>
 	</div>
-</div>
 
+</div>
 
 </body>
 </html>
+```
